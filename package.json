@@ -1,0 +1,35 @@
+{
+  "name": "memory-assist",
+  "version": "0.22.2",
+  "description": "Multi-layer memory assistance: inject long-term memory into each turn, with a settings page",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "memory",
+    "llm-agent",
+    "context-management"
+  ],
+  "license": "MIT",
+  "meta": {
+    "title": "记忆辅助",
+    "description": "多层级记忆：一级常驻注入，二三四级按关键词命中临时提升，设置页可直接增删改。"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

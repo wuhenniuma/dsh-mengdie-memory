@@ -1,0 +1,8 @@
+# memory-assist 的 loader entry
+#
+# id 必须等于插件在 settings 里用的命名空间名（本版没用到 settings，但保持一致的约定）。
+# name 是包名，指向 ~/.dsh/plugins/memory-assist。
+- insert:
+    - id: memory-assist
+      name: memory-assist
+      config: {}

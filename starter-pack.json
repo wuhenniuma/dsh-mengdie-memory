@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "kind": "memory-assist-export",
+  "exportedAt": "2026-12-12T05:00:00.000Z",
+  "counts": { "active": 8, "archived": 0 },
+  "items": [
+    {
+      "id": "starter-01",
+      "text": "用户希望回答先给结论，再给理由",
+      "level": 2,
+      "star": 4,
+      "keys": ["回答方式", "先结论", "怎么答", "风格"],
+      "createdAt": "2026-12-12T05:00:00.000Z",
+      "lastMentionedAt": "2026-12-12T05:00:00.000Z",
+      "lastUpgradedAt": "2026-12-12T05:00:00.000Z"
+    },
+    {
+      "id": "starter-02",
+      "text": "用户在学 Python，会用到 numpy / pandas / matplotlib",
+      "level": 2,
+      "star": 3,
+      "keys": ["Python", "numpy", "pandas", "学习", "作业"],
+      "createdAt": "2026-12-12T05:00:00.000Z",
+      "lastMentionedAt": "2026-12-12T05:00:00.000Z",
+      "lastUpgradedAt": "2026-12-12T05:00:00.000Z"
+    },
+    {
+      "id": "starter-03",
+      "text": "用户讨厌长篇比喻，希望用表格和真实运行结果说话",
+      "level": 2,
+      "star": 4,
+      "keys": ["风格", "别比喻", "要表格", "直接说"],
+      "createdAt": "2026-12-12T05:00:00.000Z",
+      "lastMentionedAt": "2026-12-12T05:00:00.000Z",
+      "lastUpgradedAt": "2026-12-12T05:00:00.000Z"
+    },
+    {
+      "id": "starter-04",
+      "text": "报时间前必须先查北京时间，不许估算",
+      "level": 1,
+      "star": 5,
+      "keys": ["时间", "几点", "报时"],
+      "createdAt": "2026-12-12T05:00:00.000Z",
+      "lastMentionedAt": "2026-12-12T05:00:00.000Z",
+      "lastUpgradedAt": "2026-12-12T05:00:00.000Z"
+    },
+    {
+      "id": "starter-05",
+      "text": "改代码前先备份，出了问题要能一键还原",
+      "level": 2,
+      "star": 3,
+      "keys": ["备份", "还原", "改代码"],
+      "createdAt": "2026-12-12T05:00:00.000Z",
+      "lastMentionedAt": "2026-12-12T05:00:00.000Z",
+      "lastUpgradedAt": "2026-12-12T05:00:00.000Z"
+    },
+    {
+      "id": "starter-06",
+      "text": "给出的结论必须实际运行验证过，不要凭猜测给输出",
+      "level": 2,
+      "star": 4,
+      "keys": ["验证", "别猜", "跑一遍"],
+      "createdAt": "2026-12-12T05:00:00.000Z",
+      "lastMentionedAt": "2026-12-12T05:00:00.000Z",
+      "lastUpgradedAt": "2026-12-12T05:00:00.000Z"
+    },
+    {
+      "id": "starter-07",
+      "text": "用户偏好小步迭代：一次只改一处，改完立刻验证",
+      "level": 2,
+      "star": 3,
+      "keys": ["迭代", "小步", "节奏"],
+      "createdAt": "2026-12-12T05:00:00.000Z",
+      "lastMentionedAt": "2026-12-12T05:00:00.000Z",
+      "lastUpgradedAt": "2026-12-12T05:00:00.000Z"
+    },
+    {
+      "id": "starter-08",
+      "text": "解释专业术语时先给一句大白话，再给准确定义",
+      "level": 2,
+      "star": 3,
+      "keys": ["术语", "解释", "通俗"],
+      "createdAt": "2026-12-12T05:00:00.000Z",
+      "lastMentionedAt": "2026-12-12T05:00:00.000Z",
+      "lastUpgradedAt": "2026-12-12T05:00:00.000Z"
+    }
+  ],
+  "forgetfulSea": []
+}

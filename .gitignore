@@ -1,0 +1,40 @@
+# ---------- 依赖 / 构建 ----------
+node_modules/
+dist/
+coverage/
+.cache/
+*.tsbuildinfo
+
+# ---------- 本地记忆数据：绝不提交 ----------
+*.log
+debug.log
+memories.json
+memories.json.*
+forgetful-sea.json
+recent.json
+stats.json
+last-injection.json
+misses.json
+settings.local.json
+*.bak
+*.bak.*
+*.bak-*
+
+# ---------- 密钥 / 环境 ----------
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# ---------- 系统 / 编辑器 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---------- 临时文件 ----------
+tmp/
+temp/
+*.tmp
