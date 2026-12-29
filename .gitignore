@@ -16,6 +16,8 @@ stats.json
 last-injection.json
 misses.json
 settings.local.json
+settings.json
+usage-*.md
 *.bak
 *.bak.*
 *.bak-*
