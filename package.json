@@ -4,7 +4,7 @@
   "description": "Multi-layer memory assistance: inject long-term memory into each turn, with a settings page",
   "type": "module",
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test"
   },
   "main": "./lib/index.js",
   "exports": {
