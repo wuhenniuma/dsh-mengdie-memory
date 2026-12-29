@@ -2,7 +2,7 @@
  * memory-assist 核心行为测试（零依赖，Node 自带 test runner）
  *
  * 跑法：
- *   node --test plugins/memory-assist/test/
+ *   在仓库根目录运行 node --test
  *
  * 关键：先把 MEMORY_ASSIST_DIR 指到临时目录，再 import 插件 ——
  * 这样所有读写都发生在临时目录，绝不碰你真正的记忆库。
