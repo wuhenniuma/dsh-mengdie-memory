@@ -1,4 +1,4 @@
-# 梦蝶 · mengdie-memory
+# 梦蝶 · dsh-mengdie-memory
 
 > DeepSeek Harness 的轻量级多层记忆插件：让 AI 记得你跨会话说过什么。
 > 零依赖 · 本地 JSON · 字面匹配 · 可解释
