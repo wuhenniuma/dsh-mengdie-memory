@@ -20,7 +20,7 @@
 
 ## 安装
 
-1. 在 GitHub 页面点 `Code → Download ZIP`，解压整个压缩包（不要只解压一层）
+1. 从 [Releases](https://github.com/wuhenniuma/dsh-mengdie-memory/releases/latest) 下载 `dsh-mengdie-memory-v0.22.2.zip` 并解压（不要只解压一层）；也可以直接点 GitHub 页面的 `Code → Download ZIP`
 2. 双击 `安装.cmd` —— 可先选 `2` 演练，再选 `1` 真正安装
 3. 完全退出并重启 DSH
 4. 打开 `设置 → 记忆`：看到「N 条记忆」就装好了（空库是正常的）
